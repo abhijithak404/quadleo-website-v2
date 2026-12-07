@@ -932,8 +932,21 @@ main > section.story { background: var(--soft); overflow: visible; padding-botto
 @media (prefers-reduced-motion: reduce) { .js .pcard { opacity: 1; transform: none; } }
 
 /* ---------- Hero to products hand-off ---------- */
-main > section.hero--fan { overflow: visible; z-index: 3; }
+@media (min-width: 1000px) { main > section.hero--fan { overflow: visible; z-index: 3; } }
 .story-cards .scard2 { position: absolute; left: calc(50% - var(--cw) / 2); top: calc(50% - var(--cw) * .625); width: var(--cw); will-change: transform, opacity; opacity: 0; }
 .story-cards .scard2 .dcard { transform: none; animation: none; opacity: 1; }
 
 .footer-bottom { margin-top: clamp(40px, 5vw, 64px); }
+
+/* ---------- Responsive fixes ---------- */
+.fan-hero { grid-template-columns: minmax(0, 1fr); }
+.deck { max-width: 100%; }
+@media (max-width: 420px) {
+  .hero-pill { white-space: normal; text-align: left; font-size: 12.5px; }
+  .deck { --cw: 92px; height: 150px; }
+  .dslot { margin: 0 -14px; }
+  .tagb { display: none; }
+  .dcard--grad b { font-size: 26px; }
+  .dcard--grad > span:not(.dg-mark) { display: none; }
+}
+@media (max-width: 760px) { .js .pcard:not(.is-in) { transform: translateY(60px) scale(.96); } }
