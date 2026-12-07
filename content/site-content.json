@@ -1,0 +1,515 @@
+{
+  "source": "https://www.quadleo.com/",
+  "captured": "2026-12-05",
+  "company": {
+    "name": "Quadleo Techno Solutions Pvt Ltd",
+    "address": "2nd floor, Kerala Startup Mission Center, UL CyberPark, Nellikode P O, Kozhikode, Kerala 673016",
+    "email": "info@quadleo.com",
+    "phone": "+91 7012 733 393",
+    "whatsapp": "https://wa.me/917012733393",
+    "social": {
+      "facebook": "https://www.facebook.com/quadleo/",
+      "linkedin": "https://www.linkedin.com/company/quadleo-techno-solutions/"
+    }
+  },
+  "brand": {
+    "font": "Outfit",
+    "colors": {
+      "purple": "#6633FF",
+      "pink": "#FF4082",
+      "dark": "#0f172a",
+      "light": "#f8fafc",
+      "lightBg": "#F5F8FF",
+      "whatsapp": "#25D366"
+    },
+    "gradient": "linear-gradient(135deg, #6633FF 0%, #FF4082 100%)",
+    "logo": "assets/quadleo-logo.svg",
+    "favicon": "assets/favicon.png"
+  },
+  "seo": {
+    "title": "Quadleo Techno Solutions Pvt Ltd | Web & Mobile App Development Company in Calicut, Kerala, India",
+    "description": "Quadleo delivers website development, ecommerce solutions, custom software, mobile apps, cloud hosting, DevOps, SEO, SMO, branding, outsourcing, and next-gen AI services.",
+    "ogTitle": "Quadleo — Website Development, Software, Ecommerce, Branding & Digital Services",
+    "ogDescription": "We build high-performance websites, ecommerce stores, software, mobile apps, branding, SEO, hosting and next-gen AI solutions for growing businesses.",
+    "ogImage": "https://www.quadleo.com/assets/preview.png"
+  },
+  "hero": {
+    "eyebrow": "Pioneering The Future",
+    "title": "Beyond Innovation",
+    "body": "We are a full service Digital Agency, based in India. We Design Digital and Physical Experiences that Transform Brands, Engage Customers and Grow Businesses.",
+    "ctas": [
+      {
+        "label": "Explore Our World",
+        "href": "#services"
+      },
+      {
+        "label": "Start Project",
+        "href": "#contact"
+      }
+    ],
+    "image": "assets/hero-image.webp",
+    "floatingCards": [
+      "Concept & Strategy",
+      "Design & Prototyping",
+      "System Status: Optimal",
+      "Code Quality: A++ Grade"
+    ]
+  },
+  "about": {
+    "eyebrow": "Our Story & Mission",
+    "title": "Quadleo Techno Solutions.",
+    "quote": "Quadleo was founded on the belief that technology should be intuitive, robust, and beautiful. We don't chase trends; we set the standards for tomorrow's digital landscape.",
+    "body": "We are one of the foremost web development companies in Calicut, Kerala, India, offering a range of Web application, Mobile application and software development services to organizations in India and across the globe.",
+    "cta": "Join Our Journey",
+    "story": [
+      {
+        "title": "How we started",
+        "text": "Working in an apartment with outdated hardware, our ambition to open a software development company was born. With a lot of hard work and an insatiable drive for success, our vision began to turn into a reality."
+      },
+      {
+        "title": "How we got here",
+        "text": "Over the past years, we have faced ups and downs in all it means and have doubled in size four times over. Our iterative approach to design and development keeps us challenged, relevant and always experimenting."
+      },
+      {
+        "title": "Where we are today",
+        "text": "A team of highly skilled research driven professionals to simplify complex business processes for the end user, Our Core expertise in branding a Company/Organization to meet International Standards made us Pioneers in the market."
+      },
+      {
+        "title": "Where We're Heading",
+        "text": "Driven by innovation, we continue expanding into digital ecosystems, AI solutions, and next-gen experiences — all while staying committed to delivering future-ready products that help businesses grow and excel."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Our Expertise",
+    "title": "Future-Ready Solutions",
+    "items": [
+      {
+        "title": "Website Design & Development",
+        "text": "Build a powerful digital presence with custom-designed, high-performance websites tailored to your business. We develop responsive, secure, and user-friendly websites using modern frameworks, ensuring seamless browsing across devices.",
+        "features": [
+          "Corporate & business websites",
+          "Landing pages & portfolio sites",
+          "UI/UX design",
+          "Performance optimization",
+          "Multilingual & multi-domain setups"
+        ]
+      },
+      {
+        "title": "Ecommerce, CMS & Custom Platform Development",
+        "text": "We create scalable online stores and content-driven platforms that empower businesses to sell, manage, and grow. Whether you need a simple CMS or a full-fledged marketplace, our solutions are built for speed, security, and revenue generation.",
+        "features": [
+          "Ecommerce portals (WooCommerce, Magento, Shopify, Custom)",
+          "CMS platforms (WordPress, OpenCart, Drupal)",
+          "Marketplaces & subscription systems",
+          "Payment gateway integration",
+          "Inventory & order management"
+        ]
+      },
+      {
+        "title": "Custom Software & Application Development",
+        "text": "Transform your ideas into powerful software solutions engineered for performance and reliability. We build next-gen applications to automate workflows, improve efficiency, and enable digital transformation.",
+        "features": [
+          "Enterprise software development",
+          "CRM, ERP & HRM solutions",
+          "API development & integrations",
+          "Mobile apps (Android, iOS, Hybrid)",
+          "SAAS platforms & cloud-native architecture"
+        ]
+      },
+      {
+        "title": "Cloud Hosting, DevOps & Server Management",
+        "text": "Ensure security, speed, and uptime with our professional hosting and infrastructure services. We manage everything—from deployment to monitoring—so your business runs without interruption.",
+        "features": [
+          "Cloud hosting (AWS, Google Cloud, Azure)",
+          "DevOps CI/CD pipelines",
+          "Server setup & optimization",
+          "Backup, recovery & security hardening",
+          "Performance monitoring & 24/7 server management"
+        ]
+      },
+      {
+        "title": "Digital Marketing, SEO & Social Media Growth",
+        "text": "Boost your online visibility and attract the right audience with data-driven marketing strategies. We ensure your brand stands out across search engines and social platforms.",
+        "features": [
+          "SEO (On-page, Off-page, Technical)",
+          "Social media management & content creation",
+          "PPC, Google Ads & Meta Ads",
+          "Online reputation management",
+          "Analytics, reporting & growth strategy"
+        ]
+      },
+      {
+        "title": "Design, Branding & Creative Solutions",
+        "text": "Craft a memorable identity that reflects your story and sets you apart. We blend creativity with strategy to deliver visually stunning brand experiences.",
+        "features": [
+          "Logo & brand identity",
+          "Marketing and advertising creatives",
+          "UI/UX design systems",
+          "Product packaging",
+          "3D/AR visual assets"
+        ]
+      }
+    ]
+  },
+  "whyChoose": {
+    "title": "Why Choose Quadleo?",
+    "text": "We focus on highly qualitative, timely delivered and cost-effective offshore e-Business Solutions development services. With a rich and varied experience in providing software development, project management capabilities and stringent quality standards ensure to develop solutions that give your business an edge over your competitors."
+  },
+  "process": {
+    "eyebrow": "Our Methodology",
+    "title": "From Concept to Growth",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Discover",
+        "text": "We listen to our clients and learn about your business and objectives."
+      },
+      {
+        "n": "02",
+        "title": "Plan",
+        "text": "Our planning process includes measurable goals and finely-tuned strategies."
+      },
+      {
+        "n": "03",
+        "title": "Build",
+        "text": "We handle complex projects with ease, and our problem-solving attitude is backed by vast experience."
+      },
+      {
+        "n": "04",
+        "title": "Launch",
+        "text": "We know deployment and launch are just the start of the relationship and not the end."
+      },
+      {
+        "n": "05",
+        "title": "Grow",
+        "text": "We are your web marketing, analytics, and conversion optimization partners."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client Voices",
+    "title": "Success Stories",
+    "items": [
+      {
+        "project": "Web Development Services",
+        "headline": "An exceptional team delivering world-class web solutions.",
+        "text": "Their web development expertise helped us launch a fast, secure, and scalable platform. From UI/UX to backend workflows, everything was executed beyond expectations. Their attention to detail and commitment to timelines truly stand out.",
+        "name": "Majo K Antony",
+        "role": "CEO, Rejoice Group",
+        "location": "UAE",
+        "avatar": "assets/Avatar-1.png",
+        "rating": 5
+      },
+      {
+        "project": "BillerQ for Cable TV & Broadband",
+        "headline": "Billing and customer management became unbelievably simple.",
+        "text": "We switched to BillerQ for our Cable TV & Broadband business, and it completely streamlined our billing, collections, and customer service. Complaints, payments, reminders — everything is automated. Our team productivity has increased significantly.",
+        "name": "Rajan Mathew",
+        "role": "Owner, SkyLine Cable & Broadband",
+        "location": "Kerala, India",
+        "avatar": "assets/Avatar-2.png",
+        "rating": 5
+      },
+      {
+        "project": "BillerQ for Water Purifier & AMC CRM",
+        "headline": "Perfect CRM for managing AMC, services, and customer history.",
+        "text": "BillerQ has transformed our Water Purifier service business. Tracking AMC renewals, scheduling technicians, and maintaining service history is now effortless. Our customers love the timely reminders and digital invoices.",
+        "name": "Alex K.A",
+        "role": "MD, Safedrops",
+        "location": "Kerala, India",
+        "avatar": "assets/Avatar-3.png",
+        "rating": 5
+      },
+      {
+        "project": "Healthcare HR Agency App",
+        "headline": "A complete solution for healthcare staffing and compliance.",
+        "text": "This platform helped us manage candidate onboarding, document verification, job assignments, and timesheets—all in one place. Hospitals now get exactly the staff they need, and our agency runs more efficiently than ever.",
+        "name": "Rojan Sebastian",
+        "role": "Director, Essar Healthcare Limited",
+        "location": "Ireland",
+        "avatar": "assets/Avatar-4.png",
+        "rating": 5
+      },
+      {
+        "project": "Waste Management System",
+        "headline": "Revolutionized how we track and manage waste collection.",
+        "text": "The waste management platform has given us complete visibility into routes, staff assignments, collection status, and compliance reporting. What used to be manual and error-prone is now fully digital and transparent. It has improved our operational efficiency and citizen satisfaction tremendously.",
+        "name": "Abdul Kadir",
+        "role": "CEO, RKS Brunei",
+        "location": "Brunei",
+        "avatar": "assets/Avatar-5.png",
+        "rating": 5
+      },
+      {
+        "project": "Web Development Services",
+        "headline": "Reliable technology partner we trust.",
+        "text": "Their products and custom solutions have consistently improved our operational efficiency. The team understands our business needs better than anyone and delivers beyond expectations.",
+        "name": "Mboutchack Emmanuel",
+        "role": "Business Manager",
+        "location": "Cameroon",
+        "avatar": "assets/Avatar-6.png",
+        "rating": 5
+      }
+    ]
+  },
+  "stats": {
+    "eyebrow": "Our Impact",
+    "title": "Engineering Success",
+    "items": [
+      {
+        "value": 200,
+        "suffix": "+",
+        "label": "Projects"
+      },
+      {
+        "value": 98,
+        "suffix": "%",
+        "label": "Retention",
+        "note": "live site shows 98+"
+      },
+      {
+        "value": 20,
+        "suffix": "+",
+        "label": "Products"
+      },
+      {
+        "value": 50,
+        "suffix": "+",
+        "label": "Launches"
+      },
+      {
+        "value": 10,
+        "suffix": "+",
+        "label": "Recognitions"
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Our Portfolio",
+    "title": "Featured Innovations",
+    "items": [
+      {
+        "name": "BillerQ",
+        "tag": "SaaS Platform",
+        "url": "https://billerq.com/",
+        "image": "assets/product-billerq.webp",
+        "text": "BillerQ is a SaaS-based Billing and CRM platform for subscription and utility businesses like Cable TV, Broadband, Water Purifier Services, AC Maintenance, and Solar Systems. It automates recurring billing, payments, customer support, and daily operations through web and mobile apps, and is evolving into a customizable solution for municipal and local utility billing."
+      },
+      {
+        "name": "2ndVahan.com",
+        "tag": "Automotive SaaS",
+        "url": "https://2ndvahan.com/",
+        "image": "assets/product-2ndvahan.webp",
+        "text": "2ndVahan is a SaaS-based Vehicle Dealer Management Platform built for used car, bike, and commercial vehicle businesses. It provides a unified solution for inventory, CRM, billing, documents, financials, and sales workflows—all in one place. With a web dashboard and dedicated mobile apps for admins, staff, and customers, 2ndVahan boosts operational efficiency, improves productivity, and empowers dealerships to scale faster in the automotive resale industry."
+      },
+      {
+        "name": "Healthcare HR",
+        "tag": "HealthTech",
+        "url": null,
+        "image": "assets/product-healthcare-hr.webp",
+        "text": "A workforce and recruitment management system for healthcare staffing agencies. It helps agencies match manpower requirements for hospitals based on qualifications, while healthcare professionals can register, apply for jobs, and submit attendance and timesheets. Administrators can manage employee records, verify documents, assign jobs, track timesheets, handle invoicing, and control access through role-based permissions."
+      },
+      {
+        "name": "Event Ticketing",
+        "tag": "Big Data",
+        "url": null,
+        "image": "assets/product-event.webp",
+        "text": "A complete online ticket registration and event management solution designed for conferences, expos, and large-scale events. The system supports multiple delegate categories, accommodation options, and secure online payments. It also enables offline registrations, automated QR-coded ticket generation, and customized access permissions for sessions, seminars, meals, and more. Additional capabilities include a role-based entry scanning app, spot registration tools, and detailed reporting for organizers to efficiently manage event operations."
+      },
+      {
+        "name": "Cablenine",
+        "tag": "Cable TV Billing",
+        "url": "https://cablenine.com/",
+        "image": null,
+        "text": "Helps local cable operators with subscriber management, auto invoicing, spot billing, part-payment collection, live collection monitoring and complaint management, with a GST-ready Android agent app.",
+        "note": "footer-only on live site; text drawn from cablenine.com meta description"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "name": "AlQarar",
+      "logo": "assets/clients/al-qarar.png"
+    },
+    {
+      "name": "Apsara Bakes",
+      "logo": "assets/clients/apsara-bakes.png"
+    },
+    {
+      "name": "Bharath EBooks",
+      "logo": "assets/clients/bharath-ebooks.png"
+    },
+    {
+      "name": "Bin Eid",
+      "logo": "assets/clients/bin-eid.png"
+    },
+    {
+      "name": "Doctor42",
+      "logo": "assets/clients/doctor42.png"
+    },
+    {
+      "name": "eHealth Kerala",
+      "logo": "assets/clients/eHealth.png"
+    },
+    {
+      "name": "ESSAR Health Care Limited",
+      "logo": "assets/clients/essar.png"
+    },
+    {
+      "name": "Global Composites Technologies WLL",
+      "logo": "assets/clients/global-composites.png"
+    },
+    {
+      "name": "Hotel Emirates",
+      "logo": "assets/clients/hotel-emirates.png"
+    },
+    {
+      "name": "ICAI",
+      "logo": "assets/clients/icai.png"
+    },
+    {
+      "name": "IDA",
+      "logo": "assets/clients/ida.png"
+    },
+    {
+      "name": "iReserved",
+      "logo": "assets/clients/ireserved.png"
+    },
+    {
+      "name": "TOP FOCUS",
+      "logo": "assets/clients/topfocus.png"
+    },
+    {
+      "name": "Successway",
+      "logo": "assets/clients/succesway.svg"
+    },
+    {
+      "name": "SAUFICO",
+      "logo": "assets/clients/saufico.png"
+    },
+    {
+      "name": "SAMARO",
+      "logo": "assets/clients/samaro.png"
+    },
+    {
+      "name": "Safe Drops",
+      "logo": "assets/clients/safe-drops.png"
+    },
+    {
+      "name": "Rejoice Group",
+      "logo": "assets/clients/Rejoice.png"
+    },
+    {
+      "name": "PORTINGS",
+      "logo": "assets/clients/portings.png"
+    },
+    {
+      "name": "P Alikkutty Pharmaceuticals",
+      "logo": "assets/clients/p-alikuttys-pharma.png"
+    },
+    {
+      "name": "P Alikkutty Hospitals",
+      "logo": "assets/clients/p-alikuttys-hospital.png"
+    },
+    {
+      "name": "THE NKUTTY COMPANY",
+      "logo": "assets/clients/nkutty.png"
+    },
+    {
+      "name": "NPRD",
+      "logo": "assets/clients/nprd.png"
+    },
+    {
+      "name": "RKS Brunei",
+      "logo": "assets/clients/RKS.png"
+    }
+  ],
+  "contact": {
+    "title": "Let's Create Something Extraordinary",
+    "text": "Whether you have a question or just want to say hi, our inbox is open.",
+    "form": {
+      "fields": [
+        {
+          "name": "first_name",
+          "label": "First Name",
+          "required": true
+        },
+        {
+          "name": "last_name",
+          "label": "Last Name",
+          "required": true
+        },
+        {
+          "name": "form_phone",
+          "label": "Phone Number",
+          "required": true
+        },
+        {
+          "name": "form_email",
+          "label": "Email Address",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "form_message",
+          "label": "Tell us about your project",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "form_captcha",
+          "label": "Security Code",
+          "required": true
+        }
+      ],
+      "submit": "Send Message",
+      "endpoint": "mail/form.php",
+      "success": "Message sent successfully!",
+      "error": "Unable to send message right now. Please try again later."
+    }
+  },
+  "footer": {
+    "about": "Quadleo is a leading IT solutions provider specializing in website development, ecommerce platforms, custom software, mobile applications, hosting, server management, digital marketing, SEO/SMO, and branding services. We help businesses scale with modern technology, cloud infrastructure, and AI-powered digital solutions.",
+    "industries": [
+      "Retail & Ecommerce",
+      "Healthcare & Wellness",
+      "Real Estate & Construction",
+      "Education & E-Learning",
+      "Automotive & Mobility",
+      "Travel & Hospitality",
+      "Fintech & BFSI",
+      "Restaurants & Foodtech",
+      "Logistics & Transport",
+      "Government & Public Sector"
+    ],
+    "copyright": "© Quadleo Techno Solutions | All Rights Reserved."
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "#home"
+    },
+    {
+      "label": "About Us",
+      "href": "#about"
+    },
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "Strategy",
+      "href": "#strategy"
+    },
+    {
+      "label": "Products",
+      "href": "#products"
+    },
+    {
+      "label": "Let's Talk",
+      "href": "#contact",
+      "cta": true
+    }
+  ]
+}
