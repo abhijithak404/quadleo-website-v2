@@ -23,7 +23,7 @@
 - [2ndVahan](https://2ndvahan.com/): dealer management for used car, bike and commercial vehicle businesses.
 - [Cablenine](https://cablenine.com/): spot billing and collections for local cable TV operators.
 - [Healthcare HR](https://www.quadleo.com/products.html#healthcare-hr): staffing, document checks and timesheets for healthcare staffing agencies.
-- [Event Ticketing](https://www.quadleo.com/products.html#event-ticketing): registration, QR passes and entry scanning for conferences and expos.
+- [4Tikets](https://4tikets.com/): all-in-one event ticketing platform to create events, sell tickets online, manage bookings and scan QR tickets at the entry gate.
 
 ## Pages
 
