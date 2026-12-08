@@ -229,9 +229,22 @@
     const open = () => wrap.classList.add("is-open");
     open();
     const ctr = wrap.nextElementSibling;
+    const go = (d) => { i = (i + d + n) % n; render(); };
+    // Auto-advance every 5s while on screen; pause on hover/focus, restart after a manual click
+    let timer = null, visible = false, held = false;
+    const stop = () => { clearInterval(timer); timer = null; };
+    const start = () => { stop(); if (!reduce && visible && !held && !document.hidden) timer = setInterval(() => go(1), 5000); };
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; start(); }, { threshold: 0.3 }).observe(wrap);
+    const hold = (v) => () => { held = v; start(); };
+    [wrap, ctr].forEach((el) => {
+      if (!el) return;
+      el.addEventListener("mouseenter", hold(true)); el.addEventListener("mouseleave", hold(false));
+      el.addEventListener("focusin", hold(true)); el.addEventListener("focusout", hold(false));
+    });
+    document.addEventListener("visibilitychange", start);
     if (ctr) {
-      $("[data-prev]", ctr)?.addEventListener("click", () => { open(); i = (i - 1 + n) % n; render(); });
-      $("[data-next]", ctr)?.addEventListener("click", () => { open(); i = (i + 1) % n; render(); });
+      $("[data-prev]", ctr)?.addEventListener("click", () => { open(); go(-1); start(); });
+      $("[data-next]", ctr)?.addEventListener("click", () => { open(); go(1); start(); });
     }
   });
 

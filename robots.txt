@@ -1,0 +1,22 @@
+# Quadleo Techno Solutions: all search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+Disallow: /mail/
+
+# AI search and assistant crawlers (listed explicitly so they are clearly allowed)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Google-Extended
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: meta-externalagent
+Allow: /
+Disallow: /mail/
+
+Sitemap: https://www.quadleo.com/sitemap.xml

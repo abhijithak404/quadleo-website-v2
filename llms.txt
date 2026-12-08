@@ -1,0 +1,34 @@
+# Quadleo Techno Solutions
+
+> Quadleo Techno Solutions Pvt Ltd is a software company at UL CyberPark, Kozhikode, Kerala, India. One team designs, builds and looks after websites, mobile apps, custom software and AI solutions, with 200+ projects delivered for clients in India, the UAE, Ireland, Brunei and Cameroon.
+
+- Office: 2nd floor, KSUM Center, UL CyberPark, Nellikode, Kozhikode, Kerala 673016, India
+- Phone / WhatsApp: +91 70127 33393
+- Email: info@quadleo.com
+- An engineer replies to new enquiries within one working day.
+
+## Services
+
+- [AI & automation](https://www.quadleo.com/services.html#ai): AI chatbots and assistants for websites and WhatsApp, document and invoice reading, smart search across company files, workflow automation and forecasts from business data.
+- [Website design & development](https://www.quadleo.com/services.html#web): corporate and business websites, landing pages, UI/UX design, multilingual sites with an easy CMS.
+- [Ecommerce & CMS](https://www.quadleo.com/services.html#ecommerce): online stores, marketplaces, WooCommerce and payment gateways.
+- [Custom software & mobile apps](https://www.quadleo.com/services.html#software): ERP, CRM, HRM and SaaS platforms, API integrations, Android and iOS apps.
+- [Cloud hosting & DevOps](https://www.quadleo.com/services.html#cloud): AWS, Azure and Google Cloud hosting, CI/CD and 24/7 server management.
+- [SEO & digital marketing](https://www.quadleo.com/services.html#marketing): SEO, social media, Google Ads and Meta Ads.
+- [Branding & creative design](https://www.quadleo.com/services.html#branding): logos, brand identity, creatives, packaging and 3D visuals.
+
+## Products (built and run by Quadleo)
+
+- [BillerQ](https://billerq.com/): SaaS billing and CRM for subscription and utility businesses such as cable TV, broadband, water purifier, AC maintenance and solar services.
+- [2ndVahan](https://2ndvahan.com/): dealer management for used car, bike and commercial vehicle businesses.
+- [Cablenine](https://cablenine.com/): spot billing and collections for local cable TV operators.
+- [Healthcare HR](https://www.quadleo.com/products.html#healthcare-hr): staffing, document checks and timesheets for healthcare staffing agencies.
+- [Event Ticketing](https://www.quadleo.com/products.html#event-ticketing): registration, QR passes and entry scanning for conferences and expos.
+
+## Pages
+
+- [Home](https://www.quadleo.com/): overview, services, products, client reviews and FAQ
+- [Services](https://www.quadleo.com/services.html)
+- [Products](https://www.quadleo.com/products.html)
+- [About](https://www.quadleo.com/about.html): company story, office and clients
+- [Contact](https://www.quadleo.com/contact.html): enquiry form, phone, WhatsApp and address
